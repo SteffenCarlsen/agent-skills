@@ -2,6 +2,16 @@
 
 Last refresh: 2026-09-15.
 
+## Targeted updates after the full snapshot
+
+| Date | Skill | Source and scope |
+| --- | --- | --- |
+| 2026-10-28 | [Council](skills/local/council/SKILL.md) | Original user-managed workflow copied from the installed `~/.codex/skills/council` folder: `SKILL.md`, `agents/openai.yaml`, and `references/design-notes.md`. Updated reviewer assignment metadata, first-report isolation, check evidence, and historical comparison for regression repairs. The design notes record the trial and external influences; no external articles or source code are bundled. |
+
+This was a three-file skill update, not a new inventory of all installed skills. The installed
+and archived Council files match by SHA-256. Structural validation passed; that does not establish
+future review quality or cost. Existing license metadata was preserved without inventing a license.
+
 ## Current local inventory
 
 88 skill copies were found in the user skill directory, system skill directory,

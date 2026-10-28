@@ -1,0 +1,4 @@
+interface:
+  display_name: "Council"
+  short_description: "Three OpenAI reviewers, one verified code review"
+  default_prompt: "Use $council to review the current changes."

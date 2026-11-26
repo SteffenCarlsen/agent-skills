@@ -6,9 +6,10 @@ Last refresh: 2026-09-15.
 
 | Date | Skill | Source and scope |
 | --- | --- | --- |
+| 2026-11-26 | [Brief to Tasks](skills/local/brief-to-tasks/SKILL.md), [Orchestrate Work](skills/local/orchestrate-work/SKILL.md) | Copied six changed files from the user-managed Codex installation. All 123 files across the 28 selected skill folders matched their installed sources by SHA-256. |
 | 2026-10-28 | [Council](skills/local/council/SKILL.md) | Original user-managed workflow copied from the installed `~/.codex/skills/council` folder: `SKILL.md`, `agents/openai.yaml`, and `references/design-notes.md`. Updated reviewer assignment metadata, first-report isolation, check evidence, and historical comparison for regression repairs. The design notes record the trial and external influences; no external articles or source code are bundled. |
 
-This was a three-file skill update, not a new inventory of all installed skills. The installed
+The October Council update was a three-file skill update, not a new inventory of all installed skills. The installed
 and archived Council files match by SHA-256. Structural validation passed; that does not establish
 future review quality or cost. Existing license metadata was preserved without inventing a license.
 

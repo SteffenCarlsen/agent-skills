@@ -6,7 +6,9 @@ Targeted update on 2026-10-28: added the installed [Council](skills/local/counci
 skill with improvements from a code-review trial. The inventory counts below remain the
 2026-09-15 full snapshot; this update did not refresh other skills. See [SOURCES.md](SOURCES.md).
 
-The current local inventory contains **88 skills**: 26 user-managed, 6 system,
+On 2026-11-26, a user-managed skill sync added [Brief to Tasks](skills/local/brief-to-tasks/SKILL.md) and updated [Orchestrate Work](skills/local/orchestrate-work/SKILL.md). The counts below describe the September full snapshot.
+
+The September inventory contained **88 skills**: 26 user-managed, 6 system,
 and 56 plugin skills across 17 cached bundles. Installed or cached does not mean
 enabled or available in every task. Older skills and plugin versions are retained.
 

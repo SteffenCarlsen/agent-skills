@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brief to Tasks"
+  short_description: "Turn designs into clear, dependency-aware task plans"
+  default_prompt: "Use $brief-to-tasks to break this design into ordered tasks, showing what is ready, what is blocked, and how completion will be verified."
